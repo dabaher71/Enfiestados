@@ -1,50 +1,61 @@
-# Welcome to your Expo app 👋
+# Enfiestados 🎉
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Event-discovery mobile app for Costa Rica** — find concerts, parties, fairs and festivals near you, plan them with friends, and publish your own events.
 
-## Get started
+[![Google Play](https://img.shields.io/badge/Google_Play-Download-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.enfiestados.app)
+[![Website](https://img.shields.io/badge/Website-enfiestados.net-FF4F8B)](https://enfiestados.net/)
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue)
 
-1. Install dependencies
+> Available on Google Play. iOS version coming soon.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## Features
 
-   ```bash
-   npx expo start
-   ```
+- **Discover events nearby** — filter by province, date, category, price or distance, with an interactive map.
+- **Personalized feed** — based on your interests and the people you follow, with quick filters (today, this weekend, free).
+- **My Plans** — save favorites, get countdowns, reminders and push notifications, and get directions.
+- **Social** — follow people, share plans and chat in groups with photos.
+- **For organizers** — publish events for free, save drafts and upload up to 3 photos per post.
+- **Accounts & privacy** — email verification, Google Sign-In, PIN password reset, private profiles, blocking and full account deletion.
+- **Multi-language** support (i18n).
 
-In the output, you'll find options to open the app in a
+## Tech stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+| Area | Technologies |
+|---|---|
+| Mobile | React Native, Expo (SDK 54), Expo Router, React Navigation, Reanimated |
+| Backend | Firebase: Authentication, Cloud Firestore, Cloud Functions, Storage |
+| Monitoring & ads | Firebase Crashlytics, Google Mobile Ads (AdMob) |
+| Maps & location | React Native Maps, Expo Location |
+| Other | i18next, Expo Notifications, EAS Build & Updates, ESLint |
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+> The first version used a Node.js/Express + MongoDB backend; the app was later migrated to Firebase.
 
-## Get a fresh project
+## Project structure
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+src/          App screens, components and logic
+functions/    Firebase Cloud Functions
+web-src/      Landing page (enfiestados.net)
+assets/       Images and icons
+tests/rules/  Firestore security rules tests
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Getting started
 
-## Learn more
+```bash
+# 1. Install dependencies
+npm install
 
-To learn more about developing your project with Expo, look at the following resources:
+# 2. Create your environment file
+cp .env.example .env   # then add your own API keys
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+# 3. Run the app
+npx expo start
+```
 
-## Join the community
+## Author
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**David Barrantes** — IT Support & Mobile Developer, Costa Rica
+[LinkedIn](https://www.linkedin.com/in/david-barrantes-3102aa251)
